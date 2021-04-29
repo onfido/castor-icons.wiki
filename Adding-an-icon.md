@@ -12,7 +12,7 @@ Usually icons will be regular ones (note the `svg/regular` directory on Boxicons
 
 Sometimes we use different naming, but in rare cases only.
 
-Exaple PR: https://github.com/onfido/castor-icons/pull/63
+Example PR: https://github.com/onfido/castor-icons/pull/63
 
 ## Custom
 
