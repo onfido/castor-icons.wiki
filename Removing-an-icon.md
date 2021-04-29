@@ -1,5 +1,3 @@
-Before contributing be sure to be familiarised with the process of [making a change](../blob/main/CONTRIBUTING.md#make-a-change).
-
 Removing an icon is only a matter of removing a mapping from `src/icons.json` file.
 
 If it was a custom icon, you will also need to remove the SVG file.
