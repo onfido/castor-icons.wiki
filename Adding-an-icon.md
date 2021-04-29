@@ -12,7 +12,7 @@ Usually icons will be regular ones (note the `svg/regular` directory on Boxicons
 
 Sometimes we use different naming, but in rare cases only.
 
-Example PR: https://github.com/onfido/castor-icons/pull/63
+[Example PR](../../pull/63)
 
 ## Custom
 
@@ -20,4 +20,4 @@ To add a custom icon, first get if off Figma (be sure to download the 24x24 pixe
 
 Don't bother about optimizing an SVG file, it will be all done automatically upon commiting to Git.
 
-Example PR: https://github.com/onfido/castor-icons/pull/182
+[Example PR](../../pull/182)
