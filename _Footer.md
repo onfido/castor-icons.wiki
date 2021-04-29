@@ -1,0 +1,1 @@
+Before contributing be sure to be familiarised with the process of [making a change](../blob/main/CONTRIBUTING.md#make-a-change).
