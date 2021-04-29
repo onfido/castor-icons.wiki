@@ -1,8 +1,8 @@
-Before contributing be sure to be familiarised with the process of [making a change](../../blob/main/CONTRIBUTING.md#make-a-change).
+Before contributing be sure to be familiarised with the process of [making a change](../blob/main/CONTRIBUTING.md#make-a-change).
 
 New icons can come from two sources; they can either be [Boxicons](https://boxicons.com/) ones, or custom.
 
-Please note that even not enforced, however recommended is to either add individual icons with separate PRs, or at least group the logical ones. This is because we do auto-generate a [CHANGELOG](../../blob/main/CHANGELOG.md) based on commits.
+Please note that even not enforced, however recommended is to either add individual icons with separate PRs, or at least group the logical ones. This is because we do auto-generate a [CHANGELOG](../blob/main/CHANGELOG.md) based on commits.
 
 ## Boxicons
 
@@ -12,7 +12,7 @@ Usually icons will be regular ones (note the `svg/regular` directory on Boxicons
 
 Sometimes we use different naming, but in rare cases only.
 
-[Example PR](../../pull/63)
+[Example PR](../pull/63)
 
 ## Custom
 
@@ -20,4 +20,4 @@ To add a custom icon, first get if off Figma (be sure to download the 24x24 pixe
 
 Don't bother about optimizing an SVG file, it will be all done automatically upon commiting to Git.
 
-[Example PR](../../pull/182)
+[Example PR](../pull/182)
