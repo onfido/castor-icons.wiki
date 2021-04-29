@@ -1,8 +1,8 @@
-Before contributing be sure to be familiarised with the process of [making a change](../blob/main/CONTRIBUTING.md#make-a-change).
+Before contributing be sure to be familiarised with the process of [making a change](../../blob/main/CONTRIBUTING.md#make-a-change).
 
 New icons can come from two sources; they can either be [Boxicons](https://boxicons.com/) ones, or custom.
 
-Please note that even not enforced, however recommended is to either add individual icons with separate PRs, or at least group the logical ones. This is because we do auto-generate a [CHANGELOG](../blob/main/CHANGELOG.md) based on commits.
+Please note that even not enforced, however recommended is to either add individual icons with separate PRs, or at least group the logical ones. This is because we do auto-generate a [CHANGELOG](../../blob/main/CHANGELOG.md) based on commits.
 
 ## Boxicons
 
